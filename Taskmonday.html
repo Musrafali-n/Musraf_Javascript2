@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // 1–10 : Type Conversion
+        //Task 1
+        let num1 = Number(prompt("Enter a number"));
+        console.log("Add 10:", num1 + 10);
+
+        //Task 2
+        let a = Number(prompt("Enter first number"));
+        let b = Number(prompt("Enter second number"));
+        console.log("Sum:", a + b);
+
+        //Task 3
+        let value = prompt("Enter any value");
+        console.log("Boolean value:", Boolean(value));
+
+        //Task 4
+        console.log("123 * 5 =", Number("123") * 5);
+
+        //Task 5
+        console.log("true to number:", Number(true));
+        console.log("false to number:", Number(false));
+
+        //Task 6
+        let text = prompt("Enter a string");
+        console.log("Boolean conversion:", Boolean(text));
+
+        //Task 7
+        console.log("Difference:", Number("100") - Number("50"));
+
+        //Task 8
+        console.log("null:", Number(null));
+        console.log("undefined:", Number(undefined));
+        console.log("empty string:", Number(""));
+
+        //Task 9
+        console.log('"10" + 20 =', "10" + 20);
+        console.log("Explanation: String concatenation");
+
+        //Task 10
+        let n = Number("25");
+        if (n > 20) {
+            console.log("25 is greater than 20");
+        }
+
+
+        // 11–20 : If / Else
+
+        //Task 11 Voting
+        let age = Number(prompt("Enter age"));
+        if (age >= 18) {
+            console.log("Eligible to vote");
+        } else {
+            console.log("Not eligible");
+        }
+
+        //Task 12 Positive or Negative
+        let num = Number(prompt("Enter number"));
+        if (num >= 0) {
+            console.log("Positive");
+        } else {
+            console.log("Negative");
+        }
+
+        //Task13 Even or Odd
+        let evenOdd = Number(prompt("Enter number"));
+        if (evenOdd % 2 === 0) {
+            console.log("Even");
+        } else {
+            console.log("Odd");
+        }
+
+        //Task14 Largest of 3 numbers
+        let x = Number(prompt("Enter first number"));
+        let y = Number(prompt("Enter second number"));
+        let z = Number(prompt("Enter third number"));
+
+        if (x > y && x > z) {
+            console.log("Largest:", x);
+        } else if (y > z) {
+            console.log("Largest:", y);
+        } else {
+            console.log("Largest:", z);
+        }
+
+        //Task15 Temperature
+        let temp = Number(prompt("Enter temperature"));
+        if (temp > 35) {
+            console.log("Hot day");
+        } else if (temp < 20) {
+            console.log("Cold day");
+        } else {
+            console.log("Normal weather");
+        }
+
+        //Task16 Pass / Fail
+        let marks = Number(prompt("Enter marks"));
+        if (marks >= 35) {
+            console.log("Pass");
+        } else {
+            console.log("Fail");
+        }
+
+        //Task17 Login
+        let username = prompt("Enter username");
+        let password = prompt("Enter password");
+
+        if (username === "admin" && password === "1234") {
+            console.log("Login successful");
+        } else {
+            console.log("Invalid login");
+        }
+
+        //Task18 Leap year
+        let year = Number(prompt("Enter year"));
+        if ((year % 4 === 0 && year % 100 !== 0) || year % 400 === 0) {
+            console.log("Leap year");
+        } else {
+            console.log("Not leap year");
+        }
+
+        //Task19 Time greeting
+        let time = Number(prompt("Enter time (0-23)"));
+
+        if (time < 12) {
+            console.log("Morning");
+        } else if (time < 17) {
+            console.log("Afternoon");
+        } else if (time < 20) {
+            console.log("Evening");
+        } else {
+            console.log("Night");
+        }
+
+        //Task20 Salary tax
+        let salary = Number(prompt("Enter salary"));
+
+        if (salary > 50000) {
+            console.log("Tax:", salary * 0.20);
+        } else if (salary > 30000) {
+            console.log("Tax:", salary * 0.10);
+        } else {
+            console.log("No tax");
+        }
+
+
+
+        // 21–30 : Loops
+
+        //Task 21
+        for (let i = 1; i <= 10; i++) {
+            console.log(i);
+        }
+
+        //Task 22
+        for (let i = 10; i >= 1; i--) {
+            console.log(i);
+        }
+
+        //Task 23
+        for (let i = 1; i <= 50; i++) {
+            if (i % 2 === 0) console.log("Even:", i);
+        }
+
+        //Task 24
+        for (let i = 1; i <= 50; i++) {
+            if (i % 2 !== 0) console.log("Odd:", i);
+        }
+
+        //Task25 Multiplication table
+        let table = Number(prompt("Enter number for table"));
+        for (let i = 1; i <= 10; i++) {
+            console.log(`${table} x ${i} = ${table * i}`);
+        }
+
+        //Task26 Sum 1–100
+        let sum = 0;
+        for (let i = 1; i <= 100; i++) {
+            sum += i;
+        }
+        console.log("Sum 1-100:", sum);
+
+        //Task27 Factorial
+        let factNum = Number(prompt("Enter number"));
+        let fact = 1;
+        for (let i = 1; i <= factNum; i++) {
+            fact *= i;
+        }
+        console.log("Factorial:", fact);
+
+        //Task28 Count divisible by 5
+        let count = 0;
+        for (let i = 1; i <= 100; i++) {
+            if (i % 5 === 0) count++;
+        }
+        console.log("Divisible by 5:", count);
+
+        //Task29 Squares
+        for (let i = 1; i <= 10; i++) {
+            console.log("Square:", i * i);
+        }
+
+        //Task30 Reverse number
+        let revNum = Number(prompt("Enter number"));
+        let rev = 0;
+
+        while (revNum > 0) {
+            let digit = revNum % 10;
+            rev = rev * 10 + digit;
+            revNum = Math.floor(revNum / 10);
+        }
+
+        console.log("Reversed:", rev);
+
+
+
+        // 31–35 : Arrays
+        //Task 31
+        let fruits = ["apple", "banana", "orange"];
+        for (let fruit of fruits) {
+            console.log(fruit);
+        }
+
+        //Task 32
+        let arr = [1, 2, 3, 4, 5];
+        console.log("Total elements:", arr.length);
+
+        //Task 33 Largest
+        let numbers = [10, 25, 5, 40, 15];
+        let max = numbers[0];
+
+        for (let n1 of numbers) {
+            if (n1 > max) max = n1;
+        }
+        console.log("Largest:", max);
+
+        //Task34 Sum
+        let arr2 = [1, 2, 3, 4, 5];
+        let sumArr = 0;
+
+        for (let n2 of arr2) {
+            sumArr += n2;
+        }
+        console.log("Array Sum:", sumArr);
+
+        //Task35 Even numbers
+        let arr3 = [2, 5, 8, 11, 20];
+        for (let n3 of arr3) {
+            if (n3 % 2 === 0) {
+                console.log("Even:", n3);
+            }
+        }
+
+
+
+        // 36–40 : Objects
+
+        //Task36
+        let person = {
+            name: "John",
+            age: 25,
+            city: "Chennai"
+        };
+
+        for (let key in person) {
+            console.log(key, person[key]);
+        }
+
+        //Task37 Count properties
+        console.log("Properties:", Object.keys(person).length);
+
+        //38 Check salary property
+        console.log("Has salary:", "salary" in person);
+
+        //Task39 Print values
+        for (let key in person) {
+            console.log(person[key]);
+        }
+
+        //Task40 Employee object
+        let employee = {
+            name: "Arun",
+            role: "Developer",
+            salary: 50000,
+            department: "IT"
+        };
+
+        for (let key in employee) {
+            console.log(key + ":", employee[key]);
+        }
+    </script>
+</body>
+
+</html>
